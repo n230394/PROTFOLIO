@@ -1,0 +1,177 @@
+
+/* Basic Settings */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f7fc;
+    color: #333333;
+}
+
+
+/* Navigation */
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #7046c8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #7046c8;
+}
+
+
+/* Home Section */
+#home {
+    padding: 100px 10%;
+    background-color: #eee9fa;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h1 {
+    font-size: 50px;
+    color: #7046c8;
+    margin: 10px 0;
+}
+
+.home-content h3 {
+    font-size: 24px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* Button */
+.button {
+    display: inline-block;
+    background-color: #7046c8;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.button:hover {
+    background-color: #50309b;
+}
+
+
+/* Common Section Settings */
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    color: #7046c8;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+/* About Section */
+#about p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+
+/* Skills Section */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: white;
+    padding: 18px 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd2f5;
+}
+
+
+/* Projects Section */
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 10px;
+    border: 1px solid #e3dcf2;
+}
+
+.project h3 {
+    color: #7046c8;
+}
+
+
+/* Contact Section */
+#contact {
+    background-color: #eee9fa;
+}
+
+#contact a {
+    color: #7046c8;
+    text-decoration: none;
+}
+
+
+/* Footer */
+footer {
+    background-color: #29243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Mobile Screen */
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+
+    .project {
+        width: 100%;
+    }
+
+}
